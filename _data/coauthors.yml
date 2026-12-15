@@ -41,10 +41,8 @@
 "Chen":
   - firstname: ["Tan", "T."]
     url: https://chentan.github.io/
-
-"Chen":
   - firstname: ["Ziyang", "Z."]
-    url: 
+    url: "https://autolab.berkeley.edu/people#:~:text=Ziyang%20Chen"
 
 "Choi":
   - firstname: ["Su Yeon", "S.Y."]
@@ -133,8 +131,6 @@
 "Kim":
   - firstname: ["Daehwa", "D."]
     url: https://daehwakim.com/
-
-"Kim":
   - firstname: ["KangSan", "K."]
     url: https://sg.linkedin.com/in/antoniofowlstark
 
