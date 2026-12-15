@@ -42,6 +42,10 @@
   - firstname: ["Tan", "T."]
     url: https://chentan.github.io/
 
+"Chen":
+  - firstname: ["Ziyang", "Z."]
+    url: 
+
 "Choi":
   - firstname: ["Su Yeon", "S.Y."]
     url: https://www.linkedin.com/in/su-yeon-choi-9529b51b5/
@@ -82,13 +86,33 @@
   - firstname: ["Junyi", "J."]
     url: https://ari-psu.github.io/
 
+"Goldberg":
+  - firstname: ["Ken", "K."]
+    url: https://autolab.berkeley.edu/
+
+"Gowda":
+  - firstname: ["Shamak", "S."]
+    url: https://linkedin.com/in/shamakgowda
+
 "Hanley":
   - firstname: ["David", "D."]
     url: https://www.davidjhanley.com/
 
+"Hauser":
+  - firstname: ["Kris", "K."]
+    url: https://kkhauser.web.illinois.edu/
+
 "Huang":
   - firstname: ["Zhe", "Z."]
     url: https://tedhuang96.github.io/
+
+"Jain":
+  - firstname: ["Nikhil", "N."]
+    url: https://nikhilj.dev/
+
+"Jha":
+  - firstname: ["Devesh", "J."]
+    url: https://devesh1508.github.io/
 
 "Jin":
   - firstname: ["Shutong", "S."]
@@ -105,6 +129,10 @@
 "Kazakevich":
   - firstname: ["Grigory", "G."]
     url: https://inspirehep.net/authors/1046265
+
+"Kim":
+  - firstname: ["Daehwa", "D."]
+    url: https://daehwakim.com/
 
 "Kim":
   - firstname: ["KangSan", "K."]
@@ -170,6 +198,10 @@
   - firstname: ["Jamie", "J."]
     url: https://www.linkedin.com/in/jamiecsantos/
 
+"Shirai":
+  - firstname: ["Yuki", "Y."]
+    url: https://sites.google.com/view/yukishirai/
+
 "Smith": 
   - firstname: ["Trey", "T."]
     url: https://longhorizon.org/trey/
@@ -197,6 +229,10 @@
 "Yonehara":
   - firstname: ["Katsuya", "K."]
     url: https://www.linkedin.com/in/katsuya-yonehara-46b14965/
+
+"Yoo":
+  - firstname: ["Uksang", "U."]
+    url: https://uksangyoo.github.io/
 
 "Zahid":
   - firstname: ["Muhammad", "M."]

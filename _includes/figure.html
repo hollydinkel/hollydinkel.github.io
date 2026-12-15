@@ -3,7 +3,8 @@
 <figure>
 
   <picture>
-    {% if site.imagemagick.enabled %}
+    {% assign extension = include.path | split: "." | last | downcase | prepend: "." %}
+    {% if site.imagemagick.enabled and site.imagemagick.input_formats contains extension %}
     {% for i in site.imagemagick.widths -%}
       <source
         class="responsive-img-srcset"

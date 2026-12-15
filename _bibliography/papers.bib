@@ -1,4 +1,17 @@
-@inproceedings{{zahid2025cloudgripper,
+@inproceedings{yoo2026rhdlo,
+    author = {Yoo, Uksang and Gowda, Shamak and Jain, Nikhil and Kim, Daehwa and Jin, Shutong and Chen, Ziyang and Dinkel, Holly and Shirai, Yuki and Jha, Devesh and Hauser, Kris and Goldberg, Ken},
+    booktitle={arXiV prepring: arXiv:2612.11634v1},
+    title = {R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects},
+    year = {2026},
+    month = {December},
+    preview = {rhdlo_preview.webp},
+    abstract = {Routing hoses and tubing requires predicting dynamics for hollow deformable linear objects (HDLOs) that are difficult to capture reliably with any single simulator. We present R-HDLO, a framework for goal-conditioned hose routing that learns predictive dynamics across heterogeneous physics formulations and adapts them to previously unseen hoses through interaction. R-HDLO trains an object-centric graph dynamics model using data from AVBD, XPBD, articulated capsule-chain, and FEM simulators, then infers and refines a latent mechanics representation from observed hose interactions. Under a matched total training-data budget, multi-physics HDLO training reduces node RMSE across held-out simulation backends by 9.6% relative to the best single-source model and by up to 16.4% across single-source models. We integrate the adapted dynamics model with sampling-based model predictive control for closed-loop routing. In simulation, R-HDLO achieves 81.3% routing success across multiple hose mechanics and routing goals, compared with 25.0% for the best single-source learned model and 20.8% for the fixed-parameter direct-physics reference. On the physical system, R-HDLO achieves 62.5% average success across two routing goals while enabling replanning in approximately 1.07 s per step, over 280× faster than direct simulation. Additional results and experimental details are available on the project website at https://routing-hose.github.io/.},
+    code = {https://github.com/uksangyoo/routing-hose},
+    pdf = {https://doi.org/10.48550/arXiv.2612.11634},
+    selected = {true}
+}
+
+@inproceedings{zahid2025cloudgripper,
     author = {Zahid, Muhammad and Jin, Shutong and Dinkel, Holly and Kaliff, Axel and Wang, Ruiyu and Pokorny, Florian T.},
     booktitle={Conference on Robot Learning (Demos)},
     title = {A Demo of CloudGripper - An Open Source Cloud Robotics Testbed for Robotic Manipulation Research, Data Collection and Experimentation at Scale},
